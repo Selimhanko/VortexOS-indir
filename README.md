@@ -1,10 +1,10 @@
-# Vortex Alpha
+# VortexOS Alpha
 
 Sıfırdan yazılmış hobi işletim sistemi. Yapımcı: Selimhanko Games.
 
 ## İndir
 
-Sağdaki **Releases** bölümünden `VortexOS-Alpha-V2.iso` dosyasını indir.
+Sağdaki **Releases** bölümünden `VortexOS-Alpha-V2.13.iso` dosyasını indir.
 
 ## VirtualBox ile kurulum
 
@@ -26,5 +26,5 @@ Kurulum sihirbazında dili, kullanıcı adını ve şifreni seç. Disk seçme ek
    Yeni Başlat menüsü, Voroka demo, Yapılacaklar, Ekran Kameramanı, Paint seçim aracı, Tablo İşlev Ekle, pencere animasyonları, Türkçe/English.
 
    ## Videolar
-   - [Vortex kurulumu](https://www.youtube.com/watch?v=eb3G1uciY5g&t=20s)
+   - [VortexOS kurulumu](https://www.youtube.com/watch?v=eb3G1uciY5g&t=20s)
    - [Nasıl Güncellenir?](https://youtube/dahagelmedibekle)
